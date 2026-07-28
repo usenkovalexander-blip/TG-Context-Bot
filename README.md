@@ -35,8 +35,8 @@ Telegram-бот на Python (aiogram) с памятью диалога и под
 ## Установка
 
 ```bash
-git clone <url-репозитория>
-cd PRJ24.TGContextBOT
+git clone https://github.com/usenkovalexander-blip/TG-Context-Bot
+cd TG-Context-Bot
 python -m venv .venv
 
 # Windows PowerShell
